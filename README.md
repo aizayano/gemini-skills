@@ -2,18 +2,18 @@
 
 A curated collection of **10 production-ready `SKILL.md` files** built for the native **Gemini Skills** system. Upload them into the Gemini app once, invoke them inline with `@`, and chain multiple skills together inside the same conversation.
 
-> **Trigger Note:** Gemini updated skill triggers from `/` to `@`. All skills in this repository are invoked using **`@skill-name`** inside the Gemini app. *(Set 1 `SKILL.md` files were originally authored with `/skill-name` syntax in their internal examples — both describe the same skill behavior when invoked via `@`.)*
+> **Trigger Note:** Gemini updated skill triggers from `/` to `@`. All skills in this repository are invoked using **`@skill-name`** inside the Gemini app. *(Pack 01 `SKILL.md` files were originally authored with `/skill-name` syntax in their internal examples — both describe the same skill behavior when invoked via `@`.)*
 
 ---
 
 ## Table of Contents
 
 - [Included Skills](#included-skills)
-  - [Set 1 — Core Productivity & Utility](#set-1--core-productivity--utility)
-  - [Set 2 — Visual, Data & UI Workflows](#set-2--visual-data--ui-workflows)
+  - [Pack 01 — Core Productivity & Utility](#pack-01--core-productivity--utility)
+  - [Pack 02 — Visual, Data & UI Workflows](#pack-02--visual-data--ui-workflows)
 - [Detailed Skill Reference](#detailed-skill-reference)
-  - [Set 1 Details](#set-1-details)
-  - [Set 2 Details](#set-2-details)
+  - [Pack 01 Details](#pack-01-details)
+  - [Pack 02 Details](#pack-02-details)
 - [Chaining Skills in One Chat](#chaining-skills-in-one-chat)
 - [Repository Structure](#repository-structure)
 - [How to Install](#how-to-install)
@@ -24,7 +24,7 @@ A curated collection of **10 production-ready `SKILL.md` files** built for the n
 
 ## Included Skills
 
-### Set 1 — Core Productivity & Utility
+### Pack 01 — Core Productivity & Utility
 
 | Command | Name | What It Does | Best Input |
 | :--- | :--- | :--- | :--- |
@@ -34,7 +34,7 @@ A curated collection of **10 production-ready `SKILL.md` files** built for the n
 | **`@rewrite`** | Dynamic Tone & Persona Rewriter | Transforms drafts and copy into 14+ target voices (workplace, social media, education, creative) while keeping core facts intact. | Emails, threads, posts, or rough drafts |
 | **`@summarizer`** | Universal Content Summarizer | Condenses docs, articles, GitHub repos, changelogs, legal terms, or prior chat context into a structured 3-pillar executive brief. | URLs, release notes, long text, or prior research |
 
-### Set 2 — Visual, Data & UI Workflows
+### Pack 02 — Visual, Data & UI Workflows
 
 | Command | Name | What It Does | Best Input |
 | :--- | :--- | :--- | :--- |
@@ -48,7 +48,7 @@ A curated collection of **10 production-ready `SKILL.md` files** built for the n
 
 ## Detailed Skill Reference
 
-### Set 1 Details
+### Pack 01 Details
 
 #### `@enhance` — Prompt Intent Enhancer & Direct Executor
 - **Purpose:** Skips "here's a better prompt" advice and immediately delivers the complete, expert-level result for what you actually meant.
@@ -97,7 +97,7 @@ A curated collection of **10 production-ready `SKILL.md` files** built for the n
 
 ---
 
-### Set 2 Details
+### Pack 02 Details
 
 #### `@reverse` — Image-to-Prompt Reverse Engineer
 - **Purpose:** Analyzes an attached or earlier image and produces a self-contained plain-text reconstruction prompt (typically 80–180 words) optimized for **Nano Banana 3**.
@@ -166,20 +166,20 @@ Because Gemini Skills share conversation context, you can stack them back-to-bac
 ```text
 gemini-skills/
 ├── README.md
-│
-├── # Set 1 — Core Productivity & Utility
-├── enhance/
-│   └── SKILL.md
-├── explain/
-│   └── SKILL.md
-├── latest/
-│   └── SKILL.md
-├── rewrite/
-│   └── SKILL.md
-├── summarizer/
-│   └── SKILL.md
-│
-└── # Set 2 — Visual, Data & UI Workflows
+└── skills/
+    ├── # Pack 01 — Core Productivity & Utility
+    ├── enhance/
+    │   └── SKILL.md
+    ├── explain/
+    │   └── SKILL.md
+    ├── latest/
+    │   └── SKILL.md
+    ├── rewrite/
+    │   └── SKILL.md
+    ├── summarizer/
+    │   └── SKILL.md
+    │
+    ├── # Pack 02 — Visual, Data & UI Workflows
     ├── cloneui/
     │   └── SKILL.md
     ├── compare/
@@ -197,7 +197,7 @@ gemini-skills/
 ## How to Install
 
 ### Option A — Upload Individual Skills
-1. Download the `SKILL.md` file from any skill folder in this repository (e.g., `compare/SKILL.md`).
+1. Download the `SKILL.md` file from any skill folder inside `skills/` (e.g., `skills/compare/SKILL.md`).
 2. Open the **Gemini** web app and navigate to **Customize → Skills**.
 3. Click **Create → Upload** and select the `SKILL.md` file.
 4. Open any chat and type **`@`** followed by the skill name (e.g., `@compare`) to invoke it.
@@ -206,7 +206,7 @@ gemini-skills/
 ```bash
 git clone https://github.com/aizayano/gemini-skills.git
 ```
-Then upload whichever `<skill-name>/SKILL.md` files you want from the cloned folder using **Customize → Skills → Create → Upload**.
+Then upload whichever `skills/<skill-name>/SKILL.md` files you want from the cloned folder using **Customize → Skills → Create → Upload**.
 
 ---
 
