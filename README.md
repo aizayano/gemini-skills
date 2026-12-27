@@ -165,6 +165,7 @@ Because Gemini Skills share conversation context, you can stack them back-to-bac
 
 ```text
 gemini-skills/
+├── LICENSE
 ├── README.md
 └── skills/
     ├── # Pack 01 — Core Productivity & Utility
@@ -222,4 +223,4 @@ Then upload whichever `skills/<skill-name>/SKILL.md` files you want from the clo
 
 ## License
 
-Free to use, modify, and share. If you find these skills useful, consider starring the repository.
+This project is licensed under the [MIT License](LICENSE). Free to use, modify, and share. If you find these skills useful, consider starring the repository.
